@@ -89,9 +89,10 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-copy">
           <h1>
-            Your best haircut,
-            <br />
-            <span>remembered.</span>
+            <span className="hero-title-line">Your best haircut,</span>
+            <span className="hero-title-line hero-title-accent">
+              remembered.
+            </span>
           </h1>
           <p className="hero-lede">
             Save every cut, understand what you spend, and preview your next
@@ -146,7 +147,7 @@ export default function Home() {
 
       <section className="how-section" id="how-it-works">
         <div className="how-heading">
-          <p className="section-kicker">Three simple moves</p>
+          <p className="section-kicker">How TrimTrack works</p>
           <h2>Your whole haircut routine, finally connected.</h2>
           <p>
             TrimTrack keeps the useful details from each appointment and turns
@@ -185,7 +186,7 @@ export default function Home() {
       </section>
 
       <section className="feature-intro" id="features">
-        <p className="section-kicker">Built for the barber chair</p>
+        <p className="section-kicker">Haircut tracking</p>
         <h2>
           <span className="headline-line">No more “same as last time”</span>
           <span className="headline-accent">and hoping for the best.</span>
@@ -269,7 +270,6 @@ export default function Home() {
 
       <section className="conversion-strip" aria-label="Download TrimTrack">
         <div>
-          <p className="section-kicker">Patterns, without spreadsheets</p>
           <h2>Know when you’re due—and what a great cut costs.</h2>
         </div>
         <AppStoreButton />
@@ -277,7 +277,7 @@ export default function Home() {
 
       <section className="ai-section" id="ai-stylist">
         <div className="ai-heading">
-          <p className="section-kicker">AI Stylist</p>
+          <p className="section-kicker">AI hairstyle previews</p>
           <h2>
             Try the cut
             <br />
@@ -305,10 +305,6 @@ export default function Home() {
               />
             </div>
           </div>
-          <div className="ai-arrow" aria-hidden="true">
-            <span>✦</span>
-            <i>AI</i>
-          </div>
           <div className="ai-phone ai-after">
             <div className="ai-label">
               <span>02</span> Preview
@@ -327,7 +323,6 @@ export default function Home() {
 
         <div className="conversion-strip conversion-strip-ai">
           <div>
-            <p className="section-kicker">Your photo. Your next look.</p>
             <h2>See the idea before you explain it in the chair.</h2>
           </div>
           <AppStoreButton />
@@ -404,7 +399,6 @@ export default function Home() {
           ◎
         </div>
         <div>
-          <p className="section-kicker">Your style. Your data.</p>
           <h2>Useful without being intrusive.</h2>
         </div>
         <p>
@@ -423,7 +417,6 @@ export default function Home() {
 
       <section className="faq-section" id="faq">
         <div className="faq-heading">
-          <p className="section-kicker">Good to know</p>
           <h2>Questions, trimmed.</h2>
         </div>
         <div className="faq-list">
@@ -461,7 +454,6 @@ export default function Home() {
 
       <section className="final-cta">
         <div className="cta-glow" />
-        <p className="section-kicker">Your next great haircut starts here</p>
         <h2>
           Stop guessing.
           <br />
@@ -516,7 +508,7 @@ export default function Home() {
             TikTok
           </a>
         </div>
-        <small>© 2026 TrimTrack. Made in Toronto.</small>
+        <small>© 2026 TrimTrack.</small>
       </footer>
     </main>
   );
