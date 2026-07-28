@@ -185,6 +185,60 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="ai-section" id="ai-stylist">
+        <div className="ai-heading">
+          <p className="section-kicker">AI hairstyle previews</p>
+          <h2>
+            Try the cut
+            <br />
+            <span>before the cut.</span>
+          </h2>
+          <p>
+            Upload a selfie, choose a style, and see a realistic preview in
+            seconds. Explore a classic cut or describe something entirely
+            your own.
+          </p>
+        </div>
+
+        <div className="before-after">
+          <div className="ai-phone ai-before">
+            <div className="ai-label">
+              <span>01</span> Upload
+            </div>
+            <div className="phone">
+              <Image
+                src="/trimtrack-ai-textured-crop-before-2026-07-28.png"
+                alt="A selfie in TrimTrack AI Stylist with Textured Crop selected"
+                width={1179}
+                height={2556}
+                sizes="(max-width: 720px) 60vw, 310px"
+              />
+            </div>
+          </div>
+          <div className="ai-phone ai-after">
+            <div className="ai-label">
+              <span>02</span> Preview
+            </div>
+            <div className="phone">
+              <Image
+                src="/trimtrack-ai-textured-crop-after-2026-07-28.png"
+                alt="AI-generated textured crop hairstyle preview in TrimTrack"
+                width={1179}
+                height={2556}
+                sizes="(max-width: 720px) 60vw, 310px"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div className="conversion-strip conversion-strip-ai">
+          <div>
+            <h2>See the idea before you explain it in the chair.</h2>
+          </div>
+          <AppStoreButton />
+        </div>
+      </section>
+
       <section className="feature-intro" id="features">
         <p className="section-kicker">Haircut tracking</p>
         <h2>
@@ -273,60 +327,6 @@ export default function Home() {
           <h2>Know when you’re due—and what a great cut costs.</h2>
         </div>
         <AppStoreButton />
-      </section>
-
-      <section className="ai-section" id="ai-stylist">
-        <div className="ai-heading">
-          <p className="section-kicker">AI hairstyle previews</p>
-          <h2>
-            Try the cut
-            <br />
-            <span>before the cut.</span>
-          </h2>
-          <p>
-            Upload a selfie, choose a style, and see a realistic preview in
-            seconds. Explore a classic cut or describe something entirely
-            your own.
-          </p>
-        </div>
-
-        <div className="before-after">
-          <div className="ai-phone ai-before">
-            <div className="ai-label">
-              <span>01</span> Upload
-            </div>
-            <div className="phone">
-              <Image
-                src="/trimtrack-ai-before-2026-07-27.png"
-                alt="A selfie in TrimTrack AI Stylist with Long Shag selected"
-                width={1179}
-                height={2556}
-                sizes="(max-width: 720px) 60vw, 310px"
-              />
-            </div>
-          </div>
-          <div className="ai-phone ai-after">
-            <div className="ai-label">
-              <span>02</span> Preview
-            </div>
-            <div className="phone">
-              <Image
-                src="/trimtrack-ai-after-2026-07-27.png"
-                alt="AI-generated long shag hairstyle preview in TrimTrack"
-                width={1179}
-                height={2556}
-                sizes="(max-width: 720px) 60vw, 310px"
-              />
-            </div>
-          </div>
-        </div>
-
-        <div className="conversion-strip conversion-strip-ai">
-          <div>
-            <h2>See the idea before you explain it in the chair.</h2>
-          </div>
-          <AppStoreButton />
-        </div>
       </section>
 
       <section className="pro-section" id="pro">
