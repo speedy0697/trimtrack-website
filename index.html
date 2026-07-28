@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Track every haircut for free, preview new styles with AI, and unlock more creative tools and deeper insights with TrimTrack Pro."
+    />
+    <meta
+      name="keywords"
+      content="haircut tracker, hairstyle app, AI hairstyle preview, barber tracker, grooming spending, TrimTrack Pro, iPhone app"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TrimTrack" />
+    <meta
+      property="og:title"
+      content="TrimTrack — Your best haircut, remembered."
+    />
+    <meta
+      property="og:description"
+      content="Track every cut for free, preview new styles with AI, and unlock more with TrimTrack Pro."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="TrimTrack — Your best haircut, remembered."
+    />
+    <meta
+      name="twitter:description"
+      content="Track every cut for free, preview new styles with AI, and unlock more with TrimTrack Pro."
+    />
+    <link rel="icon" href="./trimtrack-icon.png" />
+    <link rel="apple-touch-icon" href="./trimtrack-icon.png" />
+    <title>TrimTrack — Your Personal Haircut Tracker</title>
+    <script>
+      (() => {
+        try {
+          const savedTheme = localStorage.getItem("trimtrack-theme");
+          const preferredTheme =
+            savedTheme === "light" || savedTheme === "dark"
+              ? savedTheme
+              : window.matchMedia("(prefers-color-scheme: light)").matches
+                ? "light"
+                : "dark";
+          document.documentElement.dataset.theme = preferredTheme;
+        } catch {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
