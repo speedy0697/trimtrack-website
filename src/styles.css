@@ -98,15 +98,27 @@ main {
   position: relative;
 }
 
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--line);
+  background: rgba(7, 10, 19, 0.72);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+}
+
 .site-nav {
-  position: relative;
-  z-index: 30;
   display: flex;
   align-items: center;
   justify-content: space-between;
   width: min(1180px, calc(100% - 48px));
   margin: 0 auto;
-  padding: 24px 0;
+  padding: 16px 0;
+}
+
+section[id] {
+  scroll-margin-top: 90px;
 }
 
 .brand {
@@ -126,10 +138,27 @@ main {
 
 .nav-links {
   display: flex;
-  gap: 34px;
-  color: #c8cbd2;
-  font-size: 15px;
-  font-weight: 500;
+  align-items: center;
+  gap: 8px;
+  color: #d7dae2;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.012em;
+  line-height: 1;
+}
+
+.nav-links a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  padding: 0 14px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  transition:
+    color 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    transform 180ms ease;
 }
 
 .nav-actions {
@@ -169,18 +198,23 @@ main {
   line-height: 1;
 }
 
-.nav-links a,
 .text-link,
 .footer-links a,
 .privacy-callout > a {
   transition: color 180ms ease;
 }
 
-.nav-links a:hover,
 .text-link:hover,
 .footer-links a:hover,
 .privacy-callout > a:hover {
   color: var(--violet);
+}
+
+.nav-links a:hover {
+  transform: translateY(-1px);
+  border-color: rgba(167, 139, 250, 0.22);
+  color: var(--ink);
+  background: rgba(167, 139, 250, 0.1);
 }
 
 .app-store-button {
@@ -1206,6 +1240,10 @@ footer small {
     linear-gradient(rgba(38, 28, 52, 0.04) 1px, transparent 1px),
     linear-gradient(90deg, rgba(38, 28, 52, 0.04) 1px, transparent 1px);
   background-size: auto, 72px 72px, 72px 72px;
+}
+
+:root[data-theme="light"] .site-header {
+  background: rgba(251, 249, 254, 0.76);
 }
 
 :root[data-theme="light"] .nav-links,

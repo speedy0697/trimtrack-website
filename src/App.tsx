@@ -59,32 +59,34 @@ function AppStoreButton({
 export default function Home() {
   return (
     <main>
-      <nav className="site-nav" aria-label="Main navigation">
-        <a className="brand" href="#top" aria-label="TrimTrack home">
-          <Image
-            src="/trimtrack-icon.png"
-            alt=""
-            width={42}
-            height={42}
-            priority
-            unoptimized
-            className="brand-icon"
-          />
-          <span>TrimTrack</span>
-        </a>
+      <header className="site-header">
+        <nav className="site-nav" aria-label="Main navigation">
+          <a className="brand" href="#top" aria-label="TrimTrack home">
+            <Image
+              src="/trimtrack-icon.png"
+              alt=""
+              width={42}
+              height={42}
+              priority
+              unoptimized
+              className="brand-icon"
+            />
+            <span>TrimTrack</span>
+          </a>
 
-        <div className="nav-links">
-          <a href="#how-it-works">How it works</a>
-          <a href="#ai-stylist">AI Stylist</a>
-          <a href="#pro">Pro</a>
-          <a href="#faq">FAQ</a>
-        </div>
+          <div className="nav-links">
+            <a href="#how-it-works">How it works</a>
+            <a href="#ai-stylist">AI Stylist</a>
+            <a href="#pro">Pro Features</a>
+            <a href="#faq">FAQ</a>
+          </div>
 
-        <div className="nav-actions">
-          <ThemeToggle />
-          <AppStoreButton compact />
-        </div>
-      </nav>
+          <div className="nav-actions">
+            <ThemeToggle />
+            <AppStoreButton compact />
+          </div>
+        </nav>
+      </header>
 
       <section className="hero" id="top">
         <div className="hero-copy">
