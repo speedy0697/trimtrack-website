@@ -1,4 +1,5 @@
 import type { ImgHTMLAttributes } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { ThemeToggle } from "./ThemeToggle";
 
 const APP_STORE_URL =
@@ -521,6 +522,7 @@ export default function Home() {
         </div>
         <small>© 2026 TrimTrack.</small>
       </footer>
+      <Analytics />
     </main>
   );
 }
