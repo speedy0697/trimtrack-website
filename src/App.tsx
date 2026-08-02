@@ -82,6 +82,15 @@ export default function Home() {
           </div>
 
           <div className="nav-actions">
+            <a
+              className="nav-download-link"
+              href={APP_STORE_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Download TrimTrack on the App Store"
+            >
+              Get the app
+            </a>
             <ThemeToggle />
             <AppStoreButton compact />
           </div>
