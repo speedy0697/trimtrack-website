@@ -124,23 +124,13 @@ export default function Home() {
         <div className="hero-product" aria-label="TrimTrack app preview">
           <div className="orb orb-one" />
           <div className="orb orb-two" />
-          <div className="phone phone-back">
+          <div className="phone phone-hero-history">
             <Image
-              src="/trimtrack-ai-after-2026-07-27.png"
-              alt="TrimTrack AI Stylist showing a generated long shag preview"
+              src="/trimtrack-haircut-history-2026-08-02.png"
+              alt="TrimTrack home screen showing a visual history of four saved haircuts"
               width={1179}
               height={2556}
-              sizes="(max-width: 720px) 44vw, 260px"
-              priority
-            />
-          </div>
-          <div className="phone phone-front">
-            <Image
-              src="/trimtrack-ai-landing-2026-07-27.png"
-              alt="TrimTrack AI Stylist ready to preview a new hairstyle"
-              width={1179}
-              height={2556}
-              sizes="(max-width: 720px) 52vw, 310px"
+              sizes="(max-width: 620px) 64vw, 320px"
               priority
             />
           </div>
@@ -219,8 +209,8 @@ export default function Home() {
             </div>
             <div className="phone">
               <Image
-                src="/trimtrack-ai-textured-crop-before-2026-07-28.png"
-                alt="A selfie in TrimTrack AI Stylist with Textured Crop selected"
+                src="/trimtrack-ai-landing-2026-07-27.png"
+                alt="A woman’s selfie uploaded to TrimTrack AI Stylist"
                 width={1179}
                 height={2556}
                 sizes="(max-width: 720px) 60vw, 310px"
@@ -233,8 +223,8 @@ export default function Home() {
             </div>
             <div className="phone">
               <Image
-                src="/trimtrack-ai-textured-crop-after-2026-07-28.png"
-                alt="AI-generated textured crop hairstyle preview in TrimTrack"
+                src="/trimtrack-ai-after-2026-07-27.png"
+                alt="The woman previewing an AI-generated long shag hairstyle in TrimTrack"
                 width={1179}
                 height={2556}
                 sizes="(max-width: 720px) 60vw, 310px"
@@ -302,34 +292,37 @@ export default function Home() {
           <span className="feature-number">02</span>
           <h3>See what your style really costs.</h3>
           <p>
-            Turn every appointment into a clearer picture of your grooming
-            habits. Track total spend, average cost, ratings, and the rhythm
-            between your cuts.
+            See when you are due, how your spending is changing, and the
+            patterns behind every visit—from average cost and rating to your
+            usual cadence and most-booked style.
           </p>
-          <ul className="check-list">
-            <li>Monthly and yearly spending trends</li>
-            <li>Average cost and visit frequency</li>
-            <li>Simple, glanceable analytics</li>
+          <ul className="check-list analytics-check-list">
+            <li>Freshness and next-cut timing</li>
+            <li>Total spend and monthly trends</li>
+            <li>Average cost and yearly change</li>
+            <li>Average rating across visits</li>
+            <li>Typical days between cuts</li>
+            <li>Your most-booked style</li>
           </ul>
         </div>
         <div className="story-visual analytics-visual">
           <div className="analytics-glow" />
           <div className="phone phone-story phone-analytics">
             <Image
-              src="/trimtrack-analytics-2026-07-27.png"
-              alt="TrimTrack analytics showing haircut spending and visit trends"
+              src="/trimtrack-analytics-2026-08-02.png"
+              alt="TrimTrack analytics showing haircut freshness, next-cut timing, yearly and monthly spend, average cost, rating, cadence, and top style"
               width={1179}
               height={2556}
               sizes="(max-width: 720px) 70vw, 340px"
             />
           </div>
           <div className="stat-card stat-spend">
-            <span>Average cut</span>
-            <strong>$75</strong>
+            <span>Spent this year</span>
+            <strong>$282</strong>
           </div>
           <div className="stat-card stat-rhythm">
-            <span>Top style</span>
-            <strong>Mid Fade</strong>
+            <span>Next cut</span>
+            <strong>Aug 31</strong>
           </div>
         </div>
       </section>

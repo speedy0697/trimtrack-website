@@ -428,25 +428,13 @@ h3 {
   height: auto;
 }
 
-.phone-front,
-.phone-back {
+.phone-hero-history {
   position: absolute;
-  width: 300px;
-}
-
-.phone-front {
-  right: 4%;
-  bottom: -4%;
+  top: -1%;
+  right: 10%;
   z-index: 5;
-  transform: rotate(3deg);
-}
-
-.phone-back {
-  top: 7%;
-  left: 0;
-  z-index: 3;
-  width: 258px;
-  transform: rotate(-5deg);
+  width: 320px;
+  transform: rotate(2deg);
 }
 
 .orb {
@@ -712,6 +700,16 @@ h3 {
   font-weight: 700;
 }
 
+.analytics-check-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 20px;
+}
+
+.analytics-check-list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+}
+
 .story-visual {
   position: relative;
   display: grid;
@@ -783,14 +781,16 @@ h3 {
 }
 
 .analytics-visual {
+  min-height: 730px;
   background:
     radial-gradient(circle at 20% 70%, rgba(236, 108, 179, 0.14), transparent 28%),
     #111827;
 }
 
 .phone-analytics {
+  height: 710px;
   z-index: 2;
-  transform: translateY(76px) rotate(-2deg);
+  transform: translateY(40px) rotate(-2deg);
 }
 
 .analytics-glow {
@@ -1423,12 +1423,8 @@ footer small {
     transform: none;
   }
 
-  .phone-back {
-    left: 10%;
-  }
-
-  .phone-front {
-    right: 10%;
+  .phone-hero-history {
+    right: 18%;
   }
 
   .promise-strip {
@@ -1576,17 +1572,13 @@ footer small {
     margin-top: 28px;
   }
 
-  .phone-front {
-    right: 2%;
-    width: 54vw;
-    border-radius: 37px;
-  }
-
-  .phone-back {
-    top: 4%;
-    left: 1%;
-    width: 46vw;
-    border-radius: 34px;
+  .phone-hero-history {
+    top: 0;
+    right: 50%;
+    width: min(64vw, 300px);
+    border-width: 6px;
+    border-radius: clamp(31px, 10vw, 43px);
+    transform: translateX(50%) rotate(2deg);
   }
 
   .promise-list {
@@ -1681,6 +1673,18 @@ footer small {
     height: auto;
     aspect-ratio: 1179 / 2556;
     transform: translateY(76px);
+  }
+
+  .analytics-visual {
+    min-height: clamp(560px, 160vw, 640px);
+  }
+
+  .phone-story.phone-analytics {
+    transform: translateY(44px) rotate(-2deg);
+  }
+
+  .analytics-check-list {
+    grid-template-columns: 1fr;
   }
 
   .detail-card {
