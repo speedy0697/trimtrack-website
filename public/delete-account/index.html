@@ -1,0 +1,155 @@
+<!doctype html>
+<!--
+  TrimTrack — account deletion request page.
+
+  Satisfies Google Play's requirement for a publicly reachable URL explaining
+  account and data deletion without requiring the app to be installed.
+
+  Hand-authored (unlike /privacy and /terms, which are generated from
+  content/*.md by scripts/build-legal.mjs) because it is a designed page rather
+  than a long-form document. Keep its retention claims in sync with the Data
+  Retention section of content/privacy.md.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your TrimTrack account</title>
+<meta name="description" content="How to delete your TrimTrack account and all associated data, with or without the app installed.">
+<link rel="icon" href="/trimtrack-icon.png">
+<link rel="apple-touch-icon" href="/trimtrack-icon.png">
+<link rel="stylesheet" href="/legal.css">
+<script>(() => {
+  try {
+    const saved = localStorage.getItem("trimtrack-theme");
+    document.documentElement.dataset.theme =
+      saved === "light" || saved === "dark"
+        ? saved
+        : window.matchMedia("(prefers-color-scheme: light)").matches
+          ? "light"
+          : "dark";
+  } catch {
+    document.documentElement.dataset.theme = "dark";
+  }
+})();</script>
+</head>
+<body>
+<main class="legal">
+  <p class="legal-back"><a href="/">← TrimTrack</a></p>
+
+  <header>
+    <span class="eyebrow">Account &amp; data</span>
+    <h1>Delete your account and data</h1>
+    <p class="lead">
+      You can permanently delete your TrimTrack account at any time — from
+      inside the app, or by emailing us if you no longer have it installed.
+      Deletion is permanent and cannot be undone.
+    </p>
+  </header>
+
+  <section class="card" aria-labelledby="in-app">
+    <h2 id="in-app">Option 1 — delete from the app (fastest)</h2>
+    <p>Deletion takes effect immediately, with no waiting period.</p>
+    <ol>
+      <li>Open TrimTrack and sign in.</li>
+      <li>Go to the <strong>Settings</strong> tab.</li>
+      <li>Scroll to the bottom and tap <strong>Delete Account</strong>.</li>
+      <li>Confirm when prompted.</li>
+    </ol>
+  </section>
+
+  <section class="card" aria-labelledby="by-email">
+    <h2 id="by-email">Option 2 — request deletion by email</h2>
+    <p>
+      Use this if you have uninstalled the app or cannot sign in. Send the
+      request from the email address associated with your TrimTrack account so
+      we can verify ownership.
+    </p>
+    <p>
+      <a class="btn"
+         href="mailto:trimtrack.support@proton.me?subject=TrimTrack%20account%20deletion%20request&amp;body=Please%20delete%20my%20TrimTrack%20account%20and%20all%20associated%20data.%0A%0AAccount%20email%3A%20">
+        Email a deletion request
+      </a>
+    </p>
+    <p class="note">
+      Or write to <a href="mailto:trimtrack.support@proton.me">trimtrack.support@proton.me</a>
+      with the subject “TrimTrack account deletion request”. We confirm and
+      complete verified requests within <strong>30 days</strong>, and in most
+      cases within a few business days.
+    </p>
+    <p class="note">
+      If you cannot email from your account address, tell us the address you
+      used and we will ask you to verify ownership another way before deleting
+      anything.
+    </p>
+  </section>
+
+  <h2 id="what-happens">What gets deleted</h2>
+  <p>
+    Deleting your account removes your sign-in credentials and everything stored
+    against your account:
+  </p>
+  <ul>
+    <li>Your profile, display name, and profile picture</li>
+    <li>Every haircut entry — style, barber, barbershop, price, rating, duration, and notes</li>
+    <li>All uploaded haircut photos</li>
+    <li>All AI hairstyle previews, face-shape analyses, and style identifications, including the source and generated images</li>
+    <li>Any share links you created for an AI look</li>
+    <li>Your saved barbers and barbershops</li>
+    <li>Your product-analytics event history on our servers</li>
+    <li>Your subscription tier and AI credit records</li>
+  </ul>
+
+  <h2 id="retained">What is kept, and why</h2>
+  <table>
+    <thead>
+      <tr><th scope="col">Data</th><th scope="col">Outcome</th><th scope="col">Why</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>In-app feedback you submitted</td>
+        <td class="tag tag-anon">Anonymised</td>
+        <td>The message is kept to improve the app, but is permanently unlinked from you and your email address.</td>
+      </tr>
+      <tr>
+        <td>Server operation logs</td>
+        <td class="tag tag-anon">Anonymised</td>
+        <td>Your account identifier is stripped. Retained briefly for security and abuse prevention.</td>
+      </tr>
+      <tr>
+        <td>Subscription and purchase records</td>
+        <td class="tag tag-keep">Retained</td>
+        <td>Held by Apple or Google and our billing provider as a transaction record. Required for tax, accounting, and refund obligations.</td>
+      </tr>
+      <tr>
+        <td>Analytics held by our analytics provider</td>
+        <td class="tag tag-keep">Deleted on request</td>
+        <td>Not removed automatically by the in-app flow. Ask us in your deletion email and we will purge it too.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="note">Retention applies only to the items listed here. Everything else is erased.</p>
+
+  <p class="note">
+    Cancelling a subscription is separate from deleting your account. Manage or
+    cancel it in
+    <a href="https://apps.apple.com/account/subscriptions" rel="noopener">Settings → Apple ID → Subscriptions</a>
+    on iOS, or
+    <a href="https://play.google.com/store/account/subscriptions" rel="noopener">Google Play → Payments &amp; subscriptions → Subscriptions</a>
+    on Android. Deleting your account does not automatically cancel an active
+    subscription or issue a refund.
+  </p>
+
+  <h2 id="questions">Questions</h2>
+  <p>
+    Email <a href="mailto:trimtrack.support@proton.me">trimtrack.support@proton.me</a>,
+    or read the full <a href="/privacy">TrimTrack Privacy Policy</a>.
+  </p>
+
+  <footer class="legal-footer">
+    <p><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/delete-account">Delete account</a></p>
+    <p>Questions? <a href="mailto:trimtrack.support@proton.me">trimtrack.support@proton.me</a></p>
+  </footer>
+</main>
+</body>
+</html>

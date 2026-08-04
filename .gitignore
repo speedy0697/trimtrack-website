@@ -3,3 +3,10 @@ dist/
 .DS_Store
 *.local
 *.tsbuildinfo
+
+# Generated from content/*.md by scripts/build-legal.mjs — edit the markdown,
+# not these. /delete-account is hand-authored and IS tracked.
+public/privacy/
+public/terms/
+.vercel
+.env*

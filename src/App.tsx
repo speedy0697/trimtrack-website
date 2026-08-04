@@ -411,13 +411,7 @@ export default function Home() {
           has no ads, and AI photo processing is clearly explained before you
           generate a look.
         </p>
-        <a
-          href="https://speedy0697.github.io/trimtrack-support/#privacy-policy"
-          target="_blank"
-          rel="noreferrer"
-        >
-          Read the privacy policy <span aria-hidden="true">↗</span>
-        </a>
+        <a href="/privacy">Read the privacy policy</a>
       </section>
 
       <section className="faq-section" id="faq">
@@ -484,20 +478,9 @@ export default function Home() {
         </a>
         <p>Track every cut. Know what you spend. Try new styles with AI.</p>
         <div className="footer-links">
-          <a
-            href="https://speedy0697.github.io/trimtrack-support/#privacy-policy"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Privacy
-          </a>
-          <a
-            href="https://speedy0697.github.io/trimtrack-support/#terms"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Terms
-          </a>
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
+          <a href="/delete-account">Delete account</a>
           <a
             href="https://www.instagram.com/trimtrack.ios"
             target="_blank"

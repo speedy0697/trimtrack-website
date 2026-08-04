@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://speedy0697.github.io/trimtrack-website/sitemap.xml
+Sitemap: https://trimtrack-haircuts.vercel.app/sitemap.xml

@@ -1,0 +1,271 @@
+/*
+ * Styling for the standalone legal pages (/privacy, /terms, /delete-account).
+ * Tokens mirror src/styles.css so these pages match the marketing site in both
+ * themes. Kept in public/ because the pages are plain HTML with no React.
+ */
+
+:root {
+  color-scheme: dark;
+  --ink: #f9fafb;
+  --muted: #9ca3af;
+  --dim: #858d9b;
+  --night: #0b1020;
+  --night-deep: #070a13;
+  --card: #151d2d;
+  --card-soft: #1d2738;
+  --line: rgba(255, 255, 255, 0.1);
+  --violet: #a78bfa;
+  --pink: #ec6cb3;
+  --danger: #f87171;
+  --ok: #34d399;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --ink: #17131f;
+  --muted: #625c6d;
+  --dim: #696272;
+  --night: #f4f0fa;
+  --night-deep: #fbf9fe;
+  --card: #ffffff;
+  --card-soft: #f2edf8;
+  --line: rgba(39, 28, 54, 0.12);
+  --violet: #7040d4;
+  --pink: #cc418f;
+  --danger: #b91c1c;
+  --ok: #047857;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 280px;
+  margin: 0;
+  padding: 2.5rem 1.25rem 4rem;
+  background: var(--night-deep);
+  color: var(--ink);
+  font-family: "Satoshi", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-text-size-adjust: 100%;
+}
+
+.legal {
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+.legal-back {
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+}
+
+.legal-back a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.legal-back a:hover,
+.legal-back a:focus-visible {
+  color: var(--violet);
+}
+
+h1 {
+  font-size: clamp(1.8rem, 5vw, 2.5rem);
+  line-height: 1.15;
+  margin: 0 0 1.75rem;
+  background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 38%, #ec6cb3 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 2.75rem 0 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+h3 {
+  font-size: 1.08rem;
+  margin: 1.75rem 0 0.5rem;
+  color: var(--violet);
+}
+
+h4 {
+  font-size: 1rem;
+  margin: 1.35rem 0 0.4rem;
+}
+
+p,
+li {
+  color: var(--ink);
+}
+
+strong {
+  color: var(--ink);
+}
+
+a {
+  color: var(--violet);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--pink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+ul,
+ol {
+  padding-left: 1.3rem;
+}
+
+li {
+  margin-bottom: 0.4rem;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: 2.5rem 0;
+}
+
+code {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.9em;
+}
+
+/* Wide tables scroll inside their own container so the page never does. */
+table {
+  display: block;
+  overflow-x: auto;
+  white-space: normal;
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.25rem 0;
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.65rem 0.8rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+  min-width: 8rem;
+}
+
+th {
+  color: var(--muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+blockquote {
+  margin: 1.25rem 0;
+  padding: 0.75rem 1.15rem;
+  border-left: 3px solid var(--violet);
+  background: var(--card);
+  border-radius: 0 8px 8px 0;
+  color: var(--muted);
+}
+
+.legal-footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.legal-footer p {
+  color: var(--muted);
+  margin: 0.35rem 0;
+}
+
+/* ── Deletion page specifics ───────────────────────────────────────────── */
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--violet);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 1.06rem;
+  margin: 0 0 2rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.35rem 1.5rem;
+  margin: 1.25rem 0;
+}
+
+.card h2 {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  font-size: 1.2rem;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 38%, #ec6cb3 100%);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.72rem 1.2rem;
+  border-radius: 10px;
+  margin-top: 0.5rem;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  color: #ffffff;
+  opacity: 0.92;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.tag {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tag-del {
+  color: var(--danger);
+}
+
+.tag-anon {
+  color: var(--violet);
+}
+
+.tag-keep {
+  color: var(--ok);
+}
