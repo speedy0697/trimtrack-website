@@ -478,6 +478,7 @@ export default function Home() {
         </a>
         <p>Track every cut. Know what you spend. Try new styles with AI.</p>
         <div className="footer-links">
+          <a href="/support">Support</a>
           <a href="/privacy">Privacy</a>
           <a href="/terms">Terms</a>
           <a href="/delete-account">Delete account</a>

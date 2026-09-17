@@ -18,6 +18,14 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 const PAGES = [
     {
+        slug: 'support',
+        source: 'content/support.md',
+        title: 'Support — TrimTrack',
+        heading: 'Support',
+        description:
+            'Get help with TrimTrack — contact details, frequently asked questions, subscriptions, and account deletion.',
+    },
+    {
         slug: 'privacy',
         source: 'content/privacy.md',
         title: 'Privacy Policy — TrimTrack',
@@ -104,7 +112,7 @@ function shell({ title, description, heading, body }) {
   <h1>${heading}</h1>
 ${body}
   <footer class="legal-footer">
-    <p><a href="/">Home</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/delete-account">Delete account</a></p>
+    <p><a href="/">Home</a> · <a href="/support">Support</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/delete-account">Delete account</a></p>
     <p>Questions? <a href="mailto:trimtrack.support@proton.me">trimtrack.support@proton.me</a></p>
   </footer>
 </main>
